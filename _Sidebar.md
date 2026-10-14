@@ -1,6 +1,7 @@
 **[[AT User Guides|Home]]**
 
 - [Using This Resource](Using-This-Resource)
+- [Accessibility Statement](Accessibility-Statement)
 - [Text to Speech Tools](Text-to-Speech-Tools)
 - [Reading Alternate Format Material](Reading-Alternate-Format-Material)
 - [Equatio Quick Start Guide](Equatio-Quick-Start-Guide)
@@ -15,4 +16,3 @@
 - [Morphic](Morphic)
 - [Browsers](Browsers)
 - [Finding More Tools](Finding-More-Tools)
-- [Accessibility Statement](Accessibility-Statement)
